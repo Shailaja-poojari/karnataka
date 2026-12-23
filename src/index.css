@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@theme{--color-forest:#12372a;--color-leaf:#2f6b4f;--color-earth:#6b4a32;--color-ivory:#f7f2e7;--color-gold:#b8944f;--font-display:"Cormorant Garamond",Georgia,serif;--font-sans:Inter,system-ui,sans-serif}
+body{background:var(--color-ivory);color:#1f2a24;font-family:var(--font-sans)}
+h1,h2,h3{font-family:var(--font-display);line-height:1.1}
+.btn{display:inline-block;border-radius:999px;padding:.45rem 1rem;font-size:.85rem;font-weight:600;cursor:pointer;background:var(--color-forest);color:var(--color-ivory)}
+.btn-o{background:transparent;color:var(--color-forest);border:1px solid var(--color-gold)}
+.chip{border-radius:999px;border:1px solid #d8cdb4;padding:.25rem .65rem;font-size:.75rem;cursor:pointer;background:#fff}
+.chip.on{background:var(--color-forest);color:#fff;border-color:var(--color-forest)}
+.pin{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;border:2px solid #fff;box-shadow:0 2px 8px #0006;cursor:pointer;font-size:15px}
+.pin.sel{outline:4px solid var(--color-gold)}
+.cluster{background:var(--color-forest);color:#fff;font:600 13px var(--font-sans);width:36px;height:36px}
+.dlabel{font:600 11px var(--font-sans);color:#fff;text-shadow:0 0 4px #000,0 0 2px #000;pointer-events:none;text-transform:uppercase;letter-spacing:.06em}
+.halo{width:64px;height:64px;border-radius:50%;background:#4ade8040;border:2px dashed #86efac;pointer-events:none}
+select,input{border:1px solid #d8cdb4;border-radius:8px;padding:.4rem .6rem;background:#fff;font-size:.85rem}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}

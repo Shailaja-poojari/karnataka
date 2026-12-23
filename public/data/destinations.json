@@ -1,0 +1,1318 @@
+[
+ {
+  "id": "kudremukh",
+  "name": "Kudremukh",
+  "district": "Chikkamagaluru",
+  "lat": 13.13,
+  "lon": 75.268,
+  "categories": [
+   "trek",
+   "forest",
+   "hill"
+  ],
+  "wiki": "Kudremukh",
+  "intro": "A grassland summit in the Western Ghats whose name means horse face in Kannada, after its profile.",
+  "season": "December to early January is best; closed in fire and heavy-rain periods",
+  "duration": "Full day",
+  "bestMonths": [
+   10,
+   11,
+   12,
+   1
+  ],
+  "history": "Iron ore was mined at Kudremukh town until mining ended in the mid 2000s under Supreme Court orders. The surrounding forests are protected as Kudremukh National Park.",
+  "unesco": "Part of the Western Ghats serial World Heritage Site (inscribed 2012).",
+  "source": "https://whc.unesco.org/en/list/1342",
+  "trek": {
+   "distance": "18 km round trip (booking portal); some operators report 20 to 22 km",
+   "elevation": "1,894 m",
+   "gain": "About 700 m climb after the first 3 km (secondary source)",
+   "difficulty": "Adventurous (portal grade)",
+   "time": "About 8 hours",
+   "start": "Mullodi anti-poaching camp",
+   "permit": "Online booking on Aranya Vihaara; certified guide",
+   "capacity": 300,
+   "capacityNote": "300 trekkers a day, per the portal as reported by a secondary guide. Confirm on the portal.",
+   "restrictions": "Closed for fire risk from 14 January to 1 June 2026, and for heavy rain in August 2026. No 2027 dates announced.",
+   "fee": "INR 575 per person (department brochure), guide fee extra. Confirm at checkout.",
+   "src": [
+    "https://aranyavihaara.karnataka.gov.in",
+    "https://www.goweekender.in/blogs/kudremukh-trek"
+   ]
+  },
+  "lastChecked": "2026-12-23",
+  "verification": "partial"
+ },
+ {
+  "id": "kumara-parvatha",
+  "name": "Kumara Parvatha (Pushpagiri)",
+  "district": "Kodagu",
+  "lat": 12.667,
+  "lon": 75.684,
+  "categories": [
+   "trek",
+   "forest",
+   "wildlife"
+  ],
+  "wiki": "Kumara_Parvata",
+  "intro": "A demanding ridge climb through forest and grassland on the edge of the Pushpagiri Wildlife Sanctuary.",
+  "season": "Post-monsoon to early winter",
+  "duration": "1 to 2 days",
+  "bestMonths": [
+   10,
+   11,
+   12,
+   1
+  ],
+  "trek": {
+   "distance": "Beedahalli route: 12 km round trip. Kukke route: about 25 to 28 km",
+   "elevation": "1,712 m",
+   "difficulty": "Needs verification",
+   "time": "About 6 hours (Beedahalli)",
+   "start": "Beedahalli, Somwarpet side",
+   "permit": "Online booking on Aranya Vihaara",
+   "capacity": 300,
+   "capacityNote": "300 a day on the Beedahalli route (portal read 29 Nov 2026, secondary report).",
+   "restrictions": "Kukke Subramanya route was not on the portal. Weekdays 4 to 29 January 2027 and all of 1 February to 31 May 2027 were blocked.",
+   "fee": "Shown at checkout",
+   "src": [
+    "https://aranyavihaara.karnataka.gov.in",
+    "https://tripunder.com/blog/kumara-parvatha-trek-booking/"
+   ]
+  },
+  "lastChecked": "2026-12-23",
+  "verification": "partial"
+ },
+ {
+  "id": "mullayanagiri",
+  "name": "Mullayanagiri",
+  "district": "Chikkamagaluru",
+  "lat": 13.391,
+  "lon": 75.721,
+  "categories": [
+   "trek",
+   "hill"
+  ],
+  "wiki": "Mullayanagiri",
+  "intro": "The highest peak in Karnataka, in the Chandra Drona hill range.",
+  "season": "October to February (general guidance)",
+  "duration": "Half to full day",
+  "bestMonths": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "trek": {
+   "distance": "About 3 km",
+   "elevation": "1,930 m",
+   "permit": "Check Aranya Vihaara for current booking rules",
+   "restrictions": "Vehicles need advance online booking for morning or afternoon slots (from 1 September 2025), via chikkamagaluru.nic.in/en/tourism.",
+   "src": [
+    "https://aranyavihaara.karnataka.gov.in",
+    "https://karnatakatourism.org/top-5-mountains-of-karnataka"
+   ]
+  },
+  "lastChecked": "2026-12-23",
+  "verification": "partial"
+ },
+ {
+  "id": "tadiandamol",
+  "name": "Tadiandamol",
+  "district": "Kodagu",
+  "lat": 12.217,
+  "lon": 75.609,
+  "categories": [
+   "trek",
+   "hill"
+  ],
+  "wiki": "Tadiandamol",
+  "intro": "The highest peak in Kodagu, reached through shola forest and grassland.",
+  "season": "October to February (general guidance)",
+  "duration": "Half to full day",
+  "bestMonths": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "trek": {
+   "distance": "About 6 km",
+   "elevation": "1,748 m",
+   "permit": "Check Aranya Vihaara for current booking rules",
+   "restrictions": null,
+   "src": [
+    "https://aranyavihaara.karnataka.gov.in",
+    "https://karnatakatourism.org/top-5-mountains-of-karnataka"
+   ]
+  },
+  "lastChecked": "2026-12-23",
+  "verification": "partial"
+ },
+ {
+  "id": "brahmagiri",
+  "name": "Brahmagiri",
+  "district": "Kodagu",
+  "lat": 11.95,
+  "lon": 75.98,
+  "categories": [
+   "trek",
+   "forest"
+  ],
+  "wiki": "Brahmagiri_(hill)",
+  "intro": "A hill range on the Karnataka and Kerala border.",
+  "season": "October to February (general guidance)",
+  "duration": "Half to full day",
+  "bestMonths": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "trek": {
+   "distance": "About 10 km",
+   "elevation": "1,608 m",
+   "permit": "Check Aranya Vihaara for current booking rules",
+   "restrictions": null,
+   "src": [
+    "https://aranyavihaara.karnataka.gov.in",
+    "https://karnatakatourism.org/top-5-mountains-of-karnataka"
+   ]
+  },
+  "lastChecked": "2026-12-23",
+  "verification": "partial"
+ },
+ {
+  "id": "nandi-hills",
+  "name": "Nandi Hills",
+  "district": "Chikkaballapura",
+  "lat": 13.37,
+  "lon": 77.683,
+  "categories": [
+   "trek",
+   "hill",
+   "fort"
+  ],
+  "wiki": "Nandi_Hills,_India",
+  "intro": "A fortified hill near Bengaluru known for sunrise views.",
+  "season": "October to February (general guidance)",
+  "duration": "Half to full day",
+  "bestMonths": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "trek": {
+   "distance": null,
+   "elevation": null,
+   "permit": "Check Aranya Vihaara for current booking rules",
+   "restrictions": "Entry is sometimes suspended, including around New Year. Check the district administration before travelling.",
+   "src": [
+    "https://aranyavihaara.karnataka.gov.in"
+   ]
+  },
+  "lastChecked": "2026-12-23",
+  "verification": "unverified"
+ },
+ {
+  "id": "skandagiri",
+  "name": "Skandagiri",
+  "district": "Chikkaballapura",
+  "lat": 13.418,
+  "lon": 77.684,
+  "categories": [
+   "trek",
+   "fort"
+  ],
+  "wiki": "Skandagiri",
+  "intro": "A short hill climb with old fort walls, popular for dawn views.",
+  "season": "October to February (general guidance)",
+  "duration": "Half to full day",
+  "bestMonths": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "trek": {
+   "distance": null,
+   "elevation": null,
+   "permit": "Check Aranya Vihaara for current booking rules",
+   "restrictions": null,
+   "src": [
+    "https://aranyavihaara.karnataka.gov.in"
+   ]
+  },
+  "lastChecked": "2026-12-23",
+  "verification": "unverified"
+ },
+ {
+  "id": "kodachadri",
+  "name": "Kodachadri",
+  "district": "Shivamogga",
+  "lat": 13.86,
+  "lon": 74.874,
+  "categories": [
+   "trek",
+   "forest"
+  ],
+  "wiki": "Kodachadri",
+  "intro": "A forested Western Ghats peak above the Kollur temple region.",
+  "season": "October to February (general guidance)",
+  "duration": "Half to full day",
+  "bestMonths": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "trek": {
+   "distance": null,
+   "elevation": null,
+   "permit": "Check Aranya Vihaara for current booking rules",
+   "restrictions": null,
+   "src": [
+    "https://aranyavihaara.karnataka.gov.in"
+   ]
+  },
+  "lastChecked": "2026-12-23",
+  "verification": "unverified"
+ },
+ {
+  "id": "nishani-motte",
+  "name": "Nishani Motte",
+  "district": "Kodagu",
+  "lat": 12.29,
+  "lon": 75.53,
+  "categories": [
+   "trek"
+  ],
+  "wiki": "Nishani_Motte",
+  "intro": "A ridge trek in the Brahmagiri side of Kodagu.",
+  "season": "October to February (general guidance)",
+  "duration": "Half to full day",
+  "bestMonths": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "trek": {
+   "distance": null,
+   "elevation": null,
+   "permit": "Check Aranya Vihaara for current booking rules",
+   "restrictions": null,
+   "src": [
+    "https://aranyavihaara.karnataka.gov.in"
+   ]
+  },
+  "lastChecked": "2026-12-23",
+  "verification": "unverified"
+ },
+ {
+  "id": "ettina-bhuja",
+  "name": "Ettina Bhuja",
+  "district": "Chikkamagaluru",
+  "lat": 13.02,
+  "lon": 75.55,
+  "categories": [
+   "trek",
+   "hill"
+  ],
+  "wiki": "Ettina_Bhuja",
+  "intro": "A shoulder-shaped peak near Mudigere; the name means ox shoulder.",
+  "season": "October to February (general guidance)",
+  "duration": "Half to full day",
+  "bestMonths": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "trek": {
+   "distance": null,
+   "elevation": null,
+   "permit": "Check Aranya Vihaara for current booking rules",
+   "restrictions": null,
+   "src": [
+    "https://aranyavihaara.karnataka.gov.in"
+   ]
+  },
+  "lastChecked": "2026-12-23",
+  "verification": "unverified"
+ },
+ {
+  "id": "madhugiri",
+  "name": "Madhugiri",
+  "district": "Tumakuru",
+  "lat": 13.66,
+  "lon": 77.21,
+  "categories": [
+   "trek",
+   "fort",
+   "adventure"
+  ],
+  "wiki": "Madhugiri_Fort",
+  "intro": "A very large granite monolith crowned by a fort.",
+  "season": "October to February (general guidance)",
+  "duration": "Half to full day",
+  "bestMonths": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "trek": {
+   "distance": null,
+   "elevation": null,
+   "permit": "Check Aranya Vihaara for current booking rules",
+   "restrictions": null,
+   "src": [
+    "https://aranyavihaara.karnataka.gov.in"
+   ]
+  },
+  "lastChecked": "2026-12-23",
+  "verification": "unverified"
+ },
+ {
+  "id": "jog-falls",
+  "name": "Jog Falls",
+  "district": "Shivamogga",
+  "lat": 14.229,
+  "lon": 74.812,
+  "categories": [
+   "waterfall"
+  ],
+  "wiki": "Jog_Falls",
+  "intro": "One of the highest plunge waterfalls in India, where the Sharavathi river drops in four streams.",
+  "season": "August to December",
+  "bestMonths": [
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "history": "Flow depends on rainfall and on releases from the Linganamakki dam upstream.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "abbey-falls",
+  "name": "Abbey Falls",
+  "district": "Kodagu",
+  "lat": 12.458,
+  "lon": 75.719,
+  "categories": [
+   "waterfall"
+  ],
+  "wiki": "Abbey_Falls",
+  "intro": "A waterfall among coffee and spice estates near Madikeri.",
+  "season": "Monsoon and after",
+  "bestMonths": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "hebbe-falls",
+  "name": "Hebbe Falls",
+  "district": "Chikkamagaluru",
+  "lat": 13.54,
+  "lon": 75.73,
+  "categories": [
+   "waterfall"
+  ],
+  "wiki": "Hebbe_Falls",
+  "intro": "A two-stage fall inside coffee country near Kemmanagundi.",
+  "bestMonths": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "gokak-falls",
+  "name": "Gokak Falls",
+  "district": "Belagavi",
+  "lat": 16.192,
+  "lon": 74.776,
+  "categories": [
+   "waterfall"
+  ],
+  "wiki": "Gokak_Falls",
+  "intro": "The Ghataprabha river falls over a wide sandstone lip.",
+  "bestMonths": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "agumbe",
+  "name": "Agumbe",
+  "district": "Shivamogga",
+  "lat": 13.502,
+  "lon": 75.09,
+  "categories": [
+   "hill",
+   "forest",
+   "eco"
+  ],
+  "wiki": "Agumbe",
+  "intro": "A rainforest village known for very heavy rainfall and sunset viewpoints.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "bandipur",
+  "name": "Bandipur National Park",
+  "district": "Chamarajanagara",
+  "lat": 11.69,
+  "lon": 76.63,
+  "categories": [
+   "wildlife",
+   "forest",
+   "eco"
+  ],
+  "wiki": "Bandipur_National_Park",
+  "intro": "A tiger reserve in the Nilgiri Biosphere Reserve.",
+  "bestMonths": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "protected": true,
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "nagarahole",
+  "name": "Nagarahole National Park",
+  "district": "Kodagu",
+  "lat": 12.03,
+  "lon": 76.12,
+  "categories": [
+   "wildlife",
+   "forest",
+   "eco"
+  ],
+  "wiki": "Nagarhole_National_Park",
+  "intro": "Forest and river landscape in the Nilgiri Biosphere Reserve, spanning Kodagu and Mysuru districts.",
+  "bestMonths": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "protected": true,
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "br-hills",
+  "name": "BR Hills",
+  "district": "Chamarajanagara",
+  "lat": 11.99,
+  "lon": 77.14,
+  "categories": [
+   "wildlife",
+   "forest",
+   "hill"
+  ],
+  "wiki": "Biligiriranganatha_Swamy_Temple_Tiger_Reserve",
+  "intro": "Hills linking the Western and Eastern Ghats, protected as a tiger reserve.",
+  "protected": true,
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "bhadra",
+  "name": "Bhadra Wildlife Sanctuary",
+  "district": "Chikkamagaluru",
+  "lat": 13.6,
+  "lon": 75.62,
+  "categories": [
+   "wildlife",
+   "forest"
+  ],
+  "wiki": "Bhadra_Wildlife_Sanctuary",
+  "intro": "A tiger reserve around the Bhadra reservoir.",
+  "protected": true,
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "bannerghatta",
+  "name": "Bannerghatta National Park",
+  "district": "Bengaluru Urban",
+  "lat": 12.8,
+  "lon": 77.577,
+  "categories": [
+   "wildlife",
+   "eco"
+  ],
+  "wiki": "Bannerghatta_National_Park",
+  "intro": "A national park and biological park on the edge of Bengaluru.",
+  "protected": true,
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "ranebennur",
+  "name": "Ranebennur Blackbuck Sanctuary",
+  "district": "Haveri",
+  "lat": 14.66,
+  "lon": 75.66,
+  "categories": [
+   "wildlife",
+   "eco"
+  ],
+  "wiki": "Ranebennur_Blackbuck_Sanctuary",
+  "intro": "Scrub and plantation habitat protected for blackbuck.",
+  "protected": true,
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "dandeli",
+  "name": "Dandeli (Kali Tiger Reserve)",
+  "district": "Uttara Kannada",
+  "lat": 15.249,
+  "lon": 74.617,
+  "categories": [
+   "adventure",
+   "wildlife",
+   "forest"
+  ],
+  "wiki": "Dandeli",
+  "intro": "Forest town on the Kali river, a base for rafting and nature stays.",
+  "protected": true,
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "ranganathittu",
+  "name": "Ranganathittu Bird Sanctuary",
+  "district": "Mandya",
+  "lat": 12.424,
+  "lon": 76.656,
+  "categories": [
+   "wildlife",
+   "lake",
+   "eco"
+  ],
+  "wiki": "Ranganathittu_Bird_Sanctuary",
+  "intro": "River islands on the Cauvery where water birds nest.",
+  "protected": true,
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "magadi",
+  "name": "Magadi Bird Sanctuary",
+  "district": "Gadag",
+  "lat": 15.21,
+  "lon": 75.51,
+  "categories": [
+   "wildlife",
+   "lake"
+  ],
+  "wiki": "Magadi_Bird_Sanctuary",
+  "intro": "A tank that draws wintering water birds.",
+  "bestMonths": [
+   11,
+   12,
+   1,
+   2
+  ],
+  "protected": true,
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "sulekere",
+  "name": "Shanti Sagara (Sulekere)",
+  "district": "Davanagere",
+  "lat": 14.13,
+  "lon": 75.9,
+  "categories": [
+   "lake"
+  ],
+  "wiki": "Shanti_Sagara",
+  "intro": "A large irrigation tank traditionally dated to the medieval period.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "tb-dam",
+  "name": "Tungabhadra Dam",
+  "district": "Vijayanagara",
+  "lat": 15.263,
+  "lon": 76.336,
+  "categories": [
+   "lake"
+  ],
+  "wiki": "Tungabhadra_Dam",
+  "intro": "Reservoir and gardens beside Hosapete, a short trip from Hampi.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "unkal",
+  "name": "Unkal Lake",
+  "district": "Dharwad",
+  "lat": 15.375,
+  "lon": 75.115,
+  "categories": [
+   "lake"
+  ],
+  "wiki": "Unkal_Lake",
+  "intro": "A lake and promenade in Hubballi.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "antara-gange",
+  "name": "Antara Gange",
+  "district": "Kolar",
+  "lat": 13.14,
+  "lon": 78.1,
+  "categories": [
+   "adventure",
+   "hill",
+   "temple"
+  ],
+  "wiki": "Anthargange",
+  "intro": "Boulder hills with caves and a temple spring outside Kolar.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "ramanagara",
+  "name": "Ramanagara Hills",
+  "district": "Bengaluru South",
+  "lat": 12.75,
+  "lon": 77.3,
+  "categories": [
+   "adventure",
+   "hill"
+  ],
+  "wiki": "Ramadevarabetta_Vulture_Sanctuary",
+  "intro": "Granite hills known for rock climbing and as the setting of the film Sholay.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "devarayanadurga",
+  "name": "Devarayanadurga",
+  "district": "Tumakuru",
+  "lat": 13.372,
+  "lon": 77.21,
+  "categories": [
+   "hill",
+   "temple"
+  ],
+  "wiki": "Devarayanadurga",
+  "intro": "A forested hill with temples at two levels.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "om-beach",
+  "name": "Om Beach, Gokarna",
+  "district": "Uttara Kannada",
+  "lat": 14.519,
+  "lon": 74.323,
+  "categories": [
+   "beach",
+   "temple"
+  ],
+  "wiki": "Gokarna,_India",
+  "intro": "A beach shaped like the Om symbol beside the pilgrimage town of Gokarna.",
+  "season": "October to February",
+  "bestMonths": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "legend": "Tradition holds that the Atmalinga of Shiva was set down at Gokarna.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "murdeshwar",
+  "name": "Murdeshwar",
+  "district": "Uttara Kannada",
+  "lat": 14.094,
+  "lon": 74.485,
+  "categories": [
+   "temple",
+   "beach"
+  ],
+  "wiki": "Murdeshwar",
+  "intro": "A seaside temple town with a very tall gopura and Shiva statue.",
+  "bestMonths": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "malpe",
+  "name": "Malpe and St Mary's Islands",
+  "district": "Udupi",
+  "lat": 13.36,
+  "lon": 74.703,
+  "categories": [
+   "beach",
+   "eco"
+  ],
+  "wiki": "Malpe",
+  "intro": "A beach and fishing port, with islands of columnar basalt offshore.",
+  "bestMonths": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "panambur",
+  "name": "Panambur Beach",
+  "district": "Dakshina Kannada",
+  "lat": 12.94,
+  "lon": 74.805,
+  "categories": [
+   "beach"
+  ],
+  "wiki": "Panambur_Beach",
+  "intro": "A city beach in Mangaluru.",
+  "bestMonths": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "hampi",
+  "name": "Hampi",
+  "district": "Vijayanagara",
+  "lat": 15.335,
+  "lon": 76.46,
+  "categories": [
+   "unesco",
+   "monument",
+   "temple",
+   "cultural"
+  ],
+  "wiki": "Hampi",
+  "intro": "The ruined capital of the Vijayanagara Empire set among granite boulders.",
+  "season": "October to February",
+  "duration": "2 to 3 days",
+  "bestMonths": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "history": "Hampi was the centre of the Vijayanagara Empire from the 14th century. The city was sacked in 1565 after the Battle of Talikota. The Virupaksha temple remains in worship.",
+  "timeline": [
+   [
+    "1336",
+    "Traditional founding date of the Vijayanagara Empire"
+   ],
+   [
+    "1509-1529",
+    "Reign of Krishnadevaraya"
+   ],
+   [
+    "1565",
+    "Battle of Talikota and the sack of the city"
+   ],
+   [
+    "1986",
+    "Inscribed on the World Heritage List"
+   ]
+  ],
+  "legend": "Local tradition links the landscape to Kishkindha of the Ramayana.",
+  "architecture": "Dravidian temple complexes, pillared halls, the stone chariot at the Vittala temple and royal enclosure structures.",
+  "unesco": "Group of Monuments at Hampi (1986).",
+  "source": "https://whc.unesco.org/en/list/241",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "pattadakal",
+  "name": "Pattadakal",
+  "district": "Bagalkote",
+  "lat": 15.949,
+  "lon": 75.816,
+  "categories": [
+   "unesco",
+   "monument",
+   "temple"
+  ],
+  "wiki": "Pattadakal",
+  "intro": "Chalukya-era temples where northern and southern architectural styles stand side by side.",
+  "bestMonths": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "history": "Developed under the Badami Chalukyas in the 7th and 8th centuries. The Virupaksha temple was commissioned by Queen Lokamahadevi.",
+  "unesco": "Group of Monuments at Pattadakal (1987).",
+  "source": "https://whc.unesco.org/en/list/239",
+  "architecture": "Both Nagara and Dravida temple forms.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "badami",
+  "name": "Badami Cave Temples",
+  "district": "Bagalkote",
+  "lat": 15.918,
+  "lon": 75.684,
+  "categories": [
+   "monument",
+   "temple"
+  ],
+  "wiki": "Badami_cave_temples",
+  "intro": "Rock-cut temples in red sandstone above Agastya lake.",
+  "bestMonths": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "history": "Badami (Vatapi) was the capital of the early Chalukyas from the 6th century. Cave 3 carries an inscription of 578 CE.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "aihole",
+  "name": "Aihole",
+  "district": "Bagalkote",
+  "lat": 16.019,
+  "lon": 75.882,
+  "categories": [
+   "monument",
+   "temple"
+  ],
+  "wiki": "Aihole",
+  "intro": "A village with many early temples, often described as a workshop of Chalukya architecture.",
+  "bestMonths": [
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "belur",
+  "name": "Chennakeshava Temple, Belur",
+  "district": "Hassan",
+  "lat": 13.163,
+  "lon": 75.86,
+  "categories": [
+   "unesco",
+   "temple"
+  ],
+  "wiki": "Chennakeshava_Temple,_Belur",
+  "intro": "A Hoysala temple famed for dense stone carving.",
+  "history": "Commissioned by King Vishnuvardhana in 1117 CE.",
+  "unesco": "Sacred Ensembles of the Hoysalas (2023).",
+  "source": "https://whc.unesco.org/en/list/1670",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "halebidu",
+  "name": "Hoysaleswara Temple, Halebidu",
+  "district": "Hassan",
+  "lat": 13.213,
+  "lon": 75.994,
+  "categories": [
+   "unesco",
+   "temple"
+  ],
+  "wiki": "Hoysaleswara_Temple",
+  "intro": "A twin-shrine temple in the old Hoysala capital, Dorasamudra.",
+  "history": "Built in the 12th century.",
+  "unesco": "Sacred Ensembles of the Hoysalas (2023).",
+  "source": "https://whc.unesco.org/en/list/1670",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "somanathapura",
+  "name": "Keshava Temple, Somanathapura",
+  "district": "Mysuru",
+  "lat": 12.276,
+  "lon": 76.882,
+  "categories": [
+   "unesco",
+   "temple"
+  ],
+  "wiki": "Chennakesava_Temple,_Somanathapura",
+  "intro": "A compact, symmetrical three-shrine Hoysala temple.",
+  "history": "Consecrated in 1268 CE under Somanatha, a Hoysala general.",
+  "unesco": "Sacred Ensembles of the Hoysalas (2023).",
+  "source": "https://whc.unesco.org/en/list/1670",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "shravanabelagola",
+  "name": "Shravanabelagola",
+  "district": "Hassan",
+  "lat": 12.854,
+  "lon": 76.489,
+  "categories": [
+   "temple",
+   "monument",
+   "cultural"
+  ],
+  "wiki": "Shravanabelagola",
+  "intro": "A Jain pilgrimage centre with a monolithic statue of Bahubali.",
+  "history": "The statue was commissioned around 981 CE by Chavundaraya, a Ganga minister. The Mahamastakabhisheka anointing is held about every 12 years.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "mysuru-palace",
+  "name": "Mysuru Palace",
+  "district": "Mysuru",
+  "lat": 12.305,
+  "lon": 76.655,
+  "categories": [
+   "fort",
+   "cultural",
+   "monument"
+  ],
+  "wiki": "Mysore_Palace",
+  "intro": "The seat of the Wadiyar dynasty and centre of the Dasara celebrations.",
+  "history": "The present palace was built between 1897 and 1912 after a fire destroyed the earlier wooden palace.",
+  "architecture": "Indo-Saracenic design by Henry Irwin.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "gol-gumbaz",
+  "name": "Gol Gumbaz",
+  "district": "Vijayapura",
+  "lat": 16.83,
+  "lon": 75.736,
+  "categories": [
+   "monument"
+  ],
+  "wiki": "Gol_Gumbaz",
+  "intro": "A 17th century tomb with a huge dome and a whispering gallery.",
+  "history": "Mausoleum of Muhammad Adil Shah of Bijapur, who died in 1656.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "bidar-fort",
+  "name": "Bidar Fort",
+  "district": "Bidar",
+  "lat": 17.923,
+  "lon": 77.524,
+  "categories": [
+   "fort"
+  ],
+  "wiki": "Bidar_Fort",
+  "intro": "A large laterite fort of the Bahmani sultans.",
+  "history": "Rebuilt in the 1420s when Ahmad Shah Wali moved the Bahmani capital to Bidar.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "kalaburagi-fort",
+  "name": "Kalaburagi Fort",
+  "district": "Kalaburagi",
+  "lat": 17.339,
+  "lon": 76.831,
+  "categories": [
+   "fort"
+  ],
+  "wiki": "Gulbarga_Fort",
+  "intro": "Fort and Jama Masjid from the first Bahmani capital.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "chitradurga",
+  "name": "Chitradurga Fort",
+  "district": "Chitradurga",
+  "lat": 14.214,
+  "lon": 76.397,
+  "categories": [
+   "fort"
+  ],
+  "wiki": "Chitradurga_Fort",
+  "intro": "Concentric stone walls across boulder hills.",
+  "history": "Greatly expanded by the Nayakas of Chitradurga; taken by Hyder Ali in 1779.",
+  "legend": "The hill is linked in folklore to the demon Hidimbasura. Onake Obavva is remembered for defending a gap in the wall.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "raichur-fort",
+  "name": "Raichur Fort",
+  "district": "Raichur",
+  "lat": 16.205,
+  "lon": 77.355,
+  "categories": [
+   "fort"
+  ],
+  "wiki": "Raichur_Fort",
+  "intro": "A fort contested for centuries in the doab between two rivers.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "yadgir-fort",
+  "name": "Yadgir Fort",
+  "district": "Yadgiri",
+  "lat": 16.765,
+  "lon": 77.14,
+  "categories": [
+   "fort"
+  ],
+  "wiki": "Yadgir_Fort",
+  "intro": "A hill fort above Yadgiri town.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "ballari-fort",
+  "name": "Ballari Fort",
+  "district": "Ballari",
+  "lat": 15.147,
+  "lon": 76.918,
+  "categories": [
+   "fort"
+  ],
+  "wiki": "Bellary_Fort",
+  "intro": "A two-level fort on a granite hill in Ballari.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "sandur",
+  "name": "Sandur Hills",
+  "district": "Ballari",
+  "lat": 15.02,
+  "lon": 76.55,
+  "categories": [
+   "hill",
+   "temple"
+  ],
+  "wiki": "Sandur",
+  "intro": "Green hill valley with old temples, including Kumaraswamy.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "devanahalli",
+  "name": "Devanahalli Fort",
+  "district": "Bengaluru North",
+  "lat": 13.249,
+  "lon": 77.712,
+  "categories": [
+   "fort"
+  ],
+  "wiki": "Devanahalli_Fort",
+  "intro": "An 18th century stone fort near Bengaluru airport; Tipu Sultan was born nearby.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "kittur",
+  "name": "Kittur Fort",
+  "district": "Belagavi",
+  "lat": 15.603,
+  "lon": 74.793,
+  "categories": [
+   "fort",
+   "cultural"
+  ],
+  "wiki": "Kittur",
+  "intro": "Associated with Rani Chennamma, who resisted the East India Company in 1824.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "lakkundi",
+  "name": "Lakkundi",
+  "district": "Gadag",
+  "lat": 15.387,
+  "lon": 75.717,
+  "categories": [
+   "monument",
+   "temple"
+  ],
+  "wiki": "Lakkundi",
+  "intro": "Village temples and stepwells from the Kalyana Chalukya period.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "itagi",
+  "name": "Mahadeva Temple, Itagi",
+  "district": "Koppal",
+  "lat": 15.45,
+  "lon": 76.0,
+  "categories": [
+   "temple",
+   "monument"
+  ],
+  "wiki": "Mahadeva_Temple,_Itagi",
+  "intro": "A finely carved Kalyana Chalukya temple of the 12th century.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "anegundi",
+  "name": "Anegundi",
+  "district": "Koppal",
+  "lat": 15.351,
+  "lon": 76.492,
+  "categories": [
+   "cultural",
+   "eco",
+   "monument"
+  ],
+  "wiki": "Anegundi",
+  "intro": "An old village across the river from Hampi with craft traditions.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "lalbagh",
+  "name": "Lalbagh Botanical Garden",
+  "district": "Bengaluru Urban",
+  "lat": 12.95,
+  "lon": 77.585,
+  "categories": [
+   "eco",
+   "cultural"
+  ],
+  "wiki": "Lalbagh",
+  "intro": "A historic botanical garden begun under Hyder Ali.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "channapatna",
+  "name": "Channapatna Craft Town",
+  "district": "Bengaluru South",
+  "lat": 12.651,
+  "lon": 77.207,
+  "categories": [
+   "cultural"
+  ],
+  "wiki": "Channapatna",
+  "intro": "Known for lacquered wooden toys.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "udupi-krishna",
+  "name": "Udupi Sri Krishna Matha",
+  "district": "Udupi",
+  "lat": 13.341,
+  "lon": 74.752,
+  "categories": [
+   "temple",
+   "cultural"
+  ],
+  "wiki": "Udupi_Sri_Krishna_Matha",
+  "intro": "A Vaishnava centre associated with Madhvacharya.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "dharmasthala",
+  "name": "Dharmasthala",
+  "district": "Dakshina Kannada",
+  "lat": 12.95,
+  "lon": 75.38,
+  "categories": [
+   "temple",
+   "cultural"
+  ],
+  "wiki": "Dharmasthala",
+  "intro": "A major pilgrimage town on the Netravati.",
+  "lastChecked": null,
+  "verification": "unverified"
+ },
+ {
+  "id": "melukote",
+  "name": "Melukote",
+  "district": "Mandya",
+  "lat": 12.66,
+  "lon": 76.65,
+  "categories": [
+   "temple",
+   "cultural",
+   "hill"
+  ],
+  "wiki": "Melukote",
+  "intro": "A hill temple town associated with Ramanujacharya.",
+  "lastChecked": null,
+  "verification": "unverified"
+ }
+]
